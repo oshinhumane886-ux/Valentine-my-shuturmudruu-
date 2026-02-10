@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(#ffdde1, #ee9ca7);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: rgba(0,0,0,0.3);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 350px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    .flower {
+      font-size: 50px;
+      margin-bottom: 10px;
+    }
+    .note {
+      margin-top: 20px;
+      font-style: italic;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="flower" id="flower">🌹</div>
+  <h1 id="title">For You</h1>
+  <p id="message">Something special is waiting…</p>
+  <div class="note" id="note"></div>
+</div>
+
+<script>
+  const today = new Date().getDate();
+
+  const surprises = {
+    8: {
+      flower: "🌹",
+      title: "Propose Day ❤️",
+      message: "From the moment you came into my life, everything feels warmer.",
+      note: "Will you be mine, not just today but always?"
+    },
+    9: {
+      flower: "🌸",
+      title: "Promise Day 🤞",
+      message: "I promise to stand by you, in chaos and calm.",
+      note: "Even on the days we don’t speak much, my heart chooses you."
+    },
+    10: {
+      flower: "🍫",
+      title: "Chocolate Day 🍫",
+      message: "Life is sweeter because of you.",
+      note: "Like chocolate, you melt my bad days away."
+    },
+    11: {
+      flower: "🧸",
+      title: "Teddy Day 🧸",
+      message: "Sending you the warmest hugs.",
+      note: "If I were there, you’d never escape my arms."
+    },
+    12: {
+      flower: "💋",
+      title: "Kiss Day 💋",
+      message: "Some feelings don’t need words.",
+      note: "This one’s sealed with love."
+    },
+    13: {
+      flower: "❤️",
+      title: "Valentine’s Eve 💖",
+      message: "Tomorrow is special, but so are you.",
+      note: "Thank you for existing."
+    },
+    14: {
+      flower: "💍",
+      title: "Valentine’s Day 💘",
+      message: "You are my today, my tomorrow, my always.",
+      note: "I choose you. Every single day."
+    }
+  };
+
+  if (surprises[today]) {
+    document.getElementById("flower").innerText = surprises[today].flower;
+    document.getElementById("title").innerText = surprises[today].title;
+    document.getElementById("message").innerText = surprises[today].message;
+    document.getElementById("note").innerText = surprises[today].note;
+  } else {
+    document.getElementById("message").innerText =
+      "Come back tomorrow… something beautiful is waiting 🌙";
+  }
+</script>
+
+</body>
+</html>
